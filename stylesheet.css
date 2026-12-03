@@ -1,0 +1,277 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+header{
+    background-color: #0077b6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #ffd166;
+}
+.hero{
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 100px 20px
+}
+
+.hero h2{
+    font-size: 42px;
+}
+
+.hero p{
+    font-size: 19px;
+}
+
+.btn{
+    display: inline-block;
+    background-color: #ffd166;
+    color: #333;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: #ffba08;
+}
+
+.features{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.card{
+    display: inline-block;
+    vertical-align: top;
+    width: 28%;
+    background-color: white;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color: #0077b6;
+}
+
+footer{
+    background-color: #023047;
+    color: white;
+    text-align: center;
+    padding: 20px
+}
+
+@media screen and (max-width: 768px){
+    .card{
+        width: 90%;
+    }
+   
+    nav a{
+        display: block;
+        margin: 10px;
+    }
+   
+    .hero h2{
+        font-size: 30px;
+    }
+}
+
+.page-title{
+    text-align: center;
+    color: #0077b6
+}
+
+#tripForm{
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+#tripForm label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#tripForm input[type="text"],
+#tripForm input[type="date"],
+#tripForm input[type="number"],
+#tripForm select,
+#tripForm textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#tripForm input[type="radio"],
+#tripForm input[type="checkbox"]{
+    accent-color: #0077b6;
+    margin-right: 8px;
+}
+
+#tripForm button{
+    background-color: #0077b6;
+    color: white;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#tripForm button:hover{
+    background-color: #023047;
+}
+
+@media screen and (max-width: 768px){
+    #tripForm{
+        margin: 15px;
+        padding: 20px;
+    }
+}
+.destination-card {
+    overflow: hidden;
+    min-width: 0;
+}
+
+.destination-img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.destinations-page main{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+.destinations-page .page-subtitle{
+    max-width: 55ch;
+    margin: 0 auto 24px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.destinations-page .search-controls{
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #dce6ec;
+    border-radius: 12px;
+}
+
+.destinations-page #citySearch {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 12px;
+    border: 1px solid #8097a5;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.destinations-page #searchBtn,
+.destinations-page .card-action-btn,
+.destinations-page .quick-picks button {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid #0077b6;
+    border-radius: 6px;
+    background-color: white;
+    color: #005680;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.destinations-page #searchBtn {
+    background-color: #005680;
+    color: white;
+}
+
+.destinations-page .quick-picks {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.destinations-page #statusMessage:empty {
+    display: none;
+}
+
+.destinations-page .results-grid {
+    max-width: 680px;
+    margin: 16px auto 0;
+}
+
+.destinations-page .features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 32px 0 0;
+    text-align: left;
+}
+
+.destinations-page .features > h2 {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.destinations-page .destination-card {
+    width: 100%;
+    margin: 0;
+    padding: 16px;
+}
+
+@media (max-width: 850px) {
+    .destinations-page .features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .destinations-page .features {
+        grid-template-columns: 1fr;
+    }
+
+    .destinations-page #searchBtn {
+        width: 100%;
+    }
+}

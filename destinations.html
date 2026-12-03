@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate - Destinations</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body class="destinations-page">
+    <header>
+        <h1>TripMate</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Plan a Trip</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="trips.html">My Trips</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">Explore Destinations</h2>
+        <p class="page-subtitle">Check live weather for our featured destinations or pick one to plan your trip.</p>
+
+        <section class="search-controls" aria-label="Destination Search">
+            <label for="citySearch">Destination City:</label>
+            <input type="text" id="citySearch" name="citySearch" list="cities" placeholder="e.g. Paris, Rome, Barcelona">
+
+            <datalist id="cities">
+                <option value="Paris"></option>
+                <option value="Rome"></option>
+                <option value="Barcelona"></option>
+                <option value="Amsterdam"></option>
+                <option value="London"></option>
+                <option value="Dublin"></option>
+            </datalist>
+
+            <button type="button" id="searchBtn">Check Weather</button>
+
+            <div class="quick-picks">
+                <span>Quick picks:</span>
+                <button type="button" class="quick-city" data-city="Paris">Paris</button>
+                <button type="button" class="quick-city" data-city="Rome">Rome</button>
+                <button type="button" class="quick-city" data-city="Barcelona">Barcelona</button>
+                <button type="button" class="quick-city" data-city="Amsterdam">Amsterdam</button>
+                <button type="button" class="quick-city" data-city="London">London</button>
+                <button type="button" class="quick-city" data-city="Dublin">Dublin</button>
+            </div>
+
+            <p id="statusMessage" role="status"></p>
+        </section>
+
+        <section id="resultsContainer" class="results-grid" aria-live="polite">
+            <!-- Dynamically created live weather card appears here -->
+        </section>
+
+        <section class="features" aria-label="Featured Destinations">
+            <h2 class="page-title">Popular Destinations</h2>
+
+            <div class="card destination-card">
+                <img src="images/paris.jpg" alt="Eiffel Tower in Paris" class="destination-img">
+                <h3>Paris</h3>
+                <p>Art museums, boulevards, river walks, and classic café culture.</p>
+                <button type="button" class="quick-city card-action-btn" data-city="Paris">Check Weather</button>
+                <a href="planner.html" class="card-action-btn">Plan Trip</a>
+            </div>
+
+            <div class="card destination-card">
+                <img src="images/rome.jpg" alt="The Colosseum in Rome" class="destination-img">
+                <h3>Rome</h3>
+                <p>Ancient landmarks, historic piazzas, and classic Italian cuisine.</p>
+                <button type="button" class="quick-city card-action-btn" data-city="Rome">Check Weather</button>
+                <a href="planner.html" class="card-action-btn">Plan Trip</a>
+            </div>
+
+            <div class="card destination-card">
+                <img src="images/barcelona.jpg" alt="Architecture and coastline in Barcelona" class="destination-img">
+                <h3>Barcelona</h3>
+                <p>Modernist architecture, city parks, markets, and coastal walks.</p>
+                <button type="button" class="quick-city card-action-btn" data-city="Barcelona">Check Weather</button>
+                <a href="planner.html" class="card-action-btn">Plan Trip</a>
+            </div>
+
+            <div class="card destination-card">
+                <img src="images/amsterdam.jpg" alt="Canals and bridges in Amsterdam" class="destination-img">
+                <h3>Amsterdam</h3>
+                <p>Historic canals, cycling routes, museums, and canal-side streets.</p>
+                <button type="button" class="quick-city card-action-btn" data-city="Amsterdam">Check Weather</button>
+                <a href="planner.html" class="card-action-btn">Plan Trip</a>
+            </div>
+
+            <div class="card destination-card">
+                <img src="images/london.jpg" alt="River Thames and landmarks in London" class="destination-img">
+                <h3>London</h3>
+                <p>Historic districts, galleries, theatre, parks, and rail links.</p>
+                <button type="button" class="quick-city card-action-btn" data-city="London">Check Weather</button>
+                <a href="planner.html" class="card-action-btn">Plan Trip</a>
+            </div>
+
+            <div class="card destination-card">
+                <img src="images/dublin.jpg" alt="River Liffey and bridges in Dublin" class="destination-img">
+                <h3>Dublin</h3>
+                <p>Literary heritage, coastal walks, historic quarters, and lively music.</p>
+                <button type="button" class="quick-city card-action-btn" data-city="Dublin">Check Weather</button>
+                <a href="planner.html" class="card-action-btn">Plan Trip</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TripMate</p>
+    </footer>
+
+    <script src="js/desti.js"></script>
+</body>
+</html>

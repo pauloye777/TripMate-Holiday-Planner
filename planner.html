@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+    
+<body>
+    <header>
+        <h1>TripMate</h1>
+        
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Plan a Trip</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="trips.html">My Trips</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2 class="page-title">Plan Your Trip</h2>
+        
+        <form id="tripForm">
+            
+            <label for="destination">Destination:</label>
+            <input type="text" id="destination" name="destination" list="cities">
+            
+            <datalist id="cities">
+                <option value="Paris"></option>
+                <option value="Rome"></option>
+                <option value="Barcelona"></option>
+                <option value="Amsterdam"></option>
+                <option value="London"></option>
+                <option value="Dublin"></option>
+            </datalist>
+            
+            <label for="departure">Departure date:</label>
+            <input type="date" id="departure" name="departure">
+            
+            <label for="returnDate">Return Date:</label>
+            <input type="date" id="returnDate" name="returnDate">
+            
+            <label for="travellers">Number of Travellers:</label>
+            <input type="number" id="travellers" name="travellers" min="1">
+            
+            <label for="accommodation">Accommodation:</label>
+            <select id="accommodation" name="accommodation">
+                <option value="" disabled selected>Select Accommodation</option>
+                <option value="Hotel">Hotel</option>
+                <option value="Hostel">Hostel</option>
+                <option value="Apartment">Apartment</option>
+            </select>
+            
+            <p>Transport Type:</p>
+            
+            <label>
+                <input type="radio" name="transport" value="Flight">Flight
+            </label>
+            
+            <label>
+                <input type="radio" name="transport" value="Train">Train
+            </label>
+            
+            <label>
+                <input type="radio" name="transport" value="Car">Car
+            </label>
+            
+            <p>Activities:</p>
+            
+            <label>
+                <input type="checkbox" name="activities" value="Sightseeing">Sightseeing
+            </label>
+            
+            <label>
+                <input type="checkbox" name="activities" value="Shopping">Shopping
+            </label>
+            
+            <label>
+                <input type="checkbox" name="activities" value="Hiking">Hiking
+            </label>
+            
+            <label for="notes">Travel Notes:</label>
+            <textarea id="notes" name="notes" rows="4"></textarea>
+            
+            <h3>Travel Budget</h3>
+            <label for="transportCost">Transport Cost (€):</label>
+            <input type="number" id="transportCost" min="0">
+            
+            <label for="accommodationCost">Accomodation Cost (€):</label>
+            <input type="number" id="accommodationCost" min="0">
+            
+            <label for="foodCost">Food Cost (€):</label>
+            <input type="number" id="foodCost" min="0">
+            
+            <label for="activityCost">Activities Cost (€):</label>
+            <input type="number" id="activityCost" min="0">
+            
+            <button type="button" id="calculateBtn">Calculate Budget</button>
+            
+            <h3 id="totalBudget">Total Budget: €0.00</h3>
+            
+            <button type="submit">Save Trip</button>
+        </form>
+        
+    </main>
+        
+    <footer>
+        <p>&copy; 2026 TripMate</p>
+    </footer>
+    
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.21.0/dist/jquery.validate.min.js"></script>
+     <script src="js/script.js"></script>
+    
+</body>
+</html>
+
+
+
+

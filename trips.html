@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Trips</title>
+      <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+    
+<body>
+     <header>
+        <h1>Trips</h1>
+                 
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Plan a Trip</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="trips.html">My Trips</a>
+        </nav>
+    
+    </header>
+    
+	<main>
+        <h2 class="page-title">My Saved Trips</h2>
+        <p class="page-subtitle">Review your planned holidays, dates, activities, and budgets.</p>
+
+        <section class="trips-toolbar">
+            <p id="tripsSummary">Total Saved Trips: 0</p>
+            <div class="toolbar-actions">
+                <a href="planner.html" class="btn">Plan Another Trip</a>
+                <button type="button" id="clearAllTripsBtn" class="danger-btn">Clear All Trips</button>
+            </div>
+        </section>
+
+        <p id="tripsStatus" role="status"></p>
+
+        <section id="savedTripsContainer" class="results-grid" aria-live="polite">
+           
+        </section>
+        
+    </main>
+    
+    
+    
+    
+    
+    
+     <footer>
+        <p>&copy; 2026 TripMate</p>
+    </footer>
+     <script src="js/trips.js"></script>
+</body>
+</html>
